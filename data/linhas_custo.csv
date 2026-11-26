@@ -1,0 +1,133 @@
+linha_id,cod_agrupador,cd,centro,conta,grupo,subgrupo,fornecedor,descricao,qtd_equip,tipo_padrao,nova_forecast,justificativa,ativo
+LIN-001,41145311918303,CDJ,11918303-CDJ Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,CS INDUSTIRA/PORTAL,MANUTENÇÃO CORRETIVA NO BREAK,0,DESPESA,False,,True
+LIN-002,41145311918303,CDJ,11918303-CDJ Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,CS INDUSTIRA/PORTAL,MANUTENÇÃO PREVENTIVA NO BREAK - CDJ/CDW/CDA,0,CONTRATO,False,Contrato Unificado Para Todos Os Cds (73K Cdw / 15K Cda),True
+LIN-003,41145311918303,CDJ,11918303-CDJ Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,-,"MANUTENÇÕES CIVIS, ELÉTRICAS E HIDRÁULICAS",0,DESPESA,False,,True
+LIN-004,41145311918303,CDJ,11918303-CDJ Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,ANTARES,REPARO DE PISOS,0,DESPESA,False,Manutenção Critica Em Junta De Dilatação Entre Blocos Evitando Quebra Das Empilhadeiras Novas,True
+LIN-005,41145311918303,CDJ,11918303-CDJ Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,-,REPARO DE TROLLERS,0,DESPESA,False,Reparo De Troller,True
+LIN-006,41145311918303,CDJ,11918303-CDJ Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,SOL DIESEL/CARBOROIL,ABASTECIMENTO DE ÓLEO DIESEL GERADOR,0,DESPESA,False,,True
+LIN-007,41145311918303,CDJ,11918303-CDJ Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,CAMPOS SERVIÇOS/SERRAL,MANUTENÇÃO SISTEMA AÉREO,0,DESPESA,False,,True
+LIN-008,41145311918303,CDJ,11918303-CDJ Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,TAITEC/SERRAL,RAMPA NIVELADORAS,0,DESPESA,False,Reajuste De Contrato Cci,True
+LIN-009,41145311918303,CDJ,11918303-CDJ Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,TAITEC/SERRAL,MANUTENÇÃO CORRETIVA RAMPA NIVELADORA,0,DESPESA,False,,True
+LIN-010,41145311918303,CDJ,11918303-CDJ Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,SENSORMATIC,PREVENTIVA TORNIQUETE,0,CONTRATO,False,,True
+LIN-011,41145311918303,CDJ,11918303-CDJ Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,DARKI,MANUTENÇÃO PREVENTIVA GERADORES,0,CONTRATO,False,Contrato De Manutenção Geradores Todos Os Cds Sp,True
+LIN-012,41145311918303,CDJ,11918303-CDJ Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,DARKI,MANUTENÇÃO CORRETIVA GERADORES,0,DESPESA,False,,True
+LIN-013,41145311918303,CDJ,11918303-CDJ Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,INVENT,MANUTENÇÃO PICK-TO-LIGHT,0,DESPESA,False,Contrato Automação Beleza,True
+LIN-014,41145311918303,CDJ,11918303-CDJ Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,KAUFFMAN,MANUTENÇÃO KAUFFMAN,0,DESPESA,False,Contrato Automação Sorter Kauffman,True
+LIN-015,41145311918303,CDJ,11918303-CDJ Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,PRISMA/SERRAL,MANUTENÇÃO CARRINHOS HIDRÁULICOS,0,DESPESA,False,Reparo Trimestral De Carrinho Hidraulicos Proprios,True
+LIN-016,41145311918303,CDJ,11918303-CDJ Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,-,INSPEÇÃO TERMOGRAFICA,0,DESPESA,False,,True
+LIN-017,41145311918303,CDJ,11918303-CDJ Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,RLS,LAVAGEM DE CAIXA D'ÁGUA,42,DESPESA,False,Lavagem + Trocal De Filtro Trimestral De Caixa D'Agua,True
+LIN-018,41145311918303,CDJ,11918303-CDJ Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,OPTECH,SERVIÇO DESOBSTRUÇÃO REDE DE ESGOTO,0,DESPESA,False,Contrato De Desobstrução De Rede De Esgoto,True
+LIN-019,41145311918303,CDJ,11918303-CDJ Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,CONFORLAB,ANÁLISE QUALIDADE DA ÁGUA,0,DESPESA,False,,True
+LIN-020,41145311918303,CDJ,11918303-CDJ Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,DELTA,RECARGA DE EXTINTORES E TESTE DAS MANGUEIRAS,0,DESPESA,False,,True
+LIN-021,41145411918303,CDJ,11918303-CDJ Manutenção,411454_Manutencao Ar Condicionado,Manutenção,Manut. Predial e instalações,BMAR,PREVENTIVA AR CONDICIONADO,0,CONTRATO,False,Reajuste De Contrato Cci,True
+LIN-022,41145411918303,CDJ,11918303-CDJ Manutenção,411454_Manutencao Ar Condicionado,Manutenção,Manut. Predial e instalações,BMAR,MANUTENÇÃO CORRETIVA AR CONDICIONADO,0,DESPESA,False,Aquisição +Instalação De Maquinas Novas,True
+LIN-023,41145611918303,CDJ,11918303-CDJ Manutenção,411456_Manutencao Escadas Rolantes E Elevadores,Manutenção,Manut. Predial e instalações,FUZA,MANTENÇÃO ELEVADORES,2,DESPESA,False,,True
+LIN-024,41145611918303,CDJ,11918303-CDJ Manutenção,411456_Manutencao Escadas Rolantes E Elevadores,Manutenção,Manut. Predial e instalações,ORONA,MANUTENÇÃO PNE,1,DESPESA,False,,True
+LIN-025,41145811918303,CDJ,11918303-CDJ Manutenção,411458_Mao De Obra Manutencao Por Terceiros,Manutenção,Serviço de Manutenção,VIDEOJET,ETIQUETADORAS/AUTOMAÇÕES,3,DESPESA,False,Contrato De Manut De Etiquetadoras Videojet,True
+LIN-026,41145811918303,CDJ,11918303-CDJ Manutenção,411458_Mao De Obra Manutencao Por Terceiros,Manutenção,Serviço de Manutenção,SUPLYPACK,MAQUINA DE ARQUEAR,0,DESPESA,False,Contrato De Manut De Maquina De Arquear,True
+LIN-027,41145811918303,CDJ,11918303-CDJ Manutenção,411458_Mao De Obra Manutencao Por Terceiros,Manutenção,Serviço de Manutenção,AGENCIA,MO MANUTENÇÃO,0,DESPESA,False,,True
+LIN-028,41145911918303,CDJ,11918303-CDJ Manutenção,411459_Materiais De Manutencao,Manutenção,Mat. De Manutenção,DIVERSOS,MATERIAS HIDRÁULICOS E ELÉTRICOS EM GERAL,0,DESPESA,False,,True
+LIN-029,41145911918303,CDJ,11918303-CDJ Manutenção,411459_Materiais De Manutencao,Manutenção,Mat. De Manutenção,DIVERSOS,MATERIAIS PICK-TO-LIGHT + DD (SPARE PARTS),2,DESPESA,False,Peças De Reparo Na Automação Beleza,True
+LIN-030,41145911918303,CDJ,11918303-CDJ Manutenção,411459_Materiais De Manutencao,Manutenção,Mat. De Manutenção,NORTEL,COMPRA DE LAMPADAS,0,DESPESA,False,,True
+LIN-031,41146011918303,CDJ,11918303-CDJ Manutenção,411460_Manutencao Laudos Tecnicos,Manutenção,Serviço de Manutenção,ELETRICA BASTOS,LAUDOS TÉCNICOS,0,DESPESA,False,Análise Termografica + Arts Pp,True
+LIN-032,41173111918303,CDJ,11918303-CDJ Manutenção,411731_Quilometragem/Pedagio/Estacionamento/ Pass Onibus,Viagens e locomoções,Reembolso de KM,-,-,0,DESPESA,False,,True
+LIN-033,41173211918303,CDJ,11918303-CDJ Manutenção,411732_Despesas Com Taxi,Viagens e locomoções,Despesa com Táxi,R1/UBER,"DESLOCAMENTO ASSOCIADOS (PRONTO SOCORRO, AUDIÊNCIAS, COMPRAS EM GERAL)",0,DESPESA,False,Deslocamento Da Equip De Manut. Aos Domingos E Feriados,True
+LIN-034,41173311918303,CDJ,11918303-CDJ Manutenção,411733_Despesas Com Refeicao,Viagens e locomoções,Refeição,-,REFEIÇÕES EM DATAS PONTUAIS (QUANDO NÃO HÁ EXPEDIENTE NO CD),0,DESPESA,False,Refeição Da Equip De Manut. Aos Domingos E Feriados,True
+LIN-035,41163911918303,CDJ,11918303-CDJ Manutenção,411639_Treinamento / Cursos,Despesa com pessoal,Treinamento,SENAI/EMFA,CAPACITAÇÃO MANUTENÇÃO (NR10/NR35),0,DESPESA,False,,True
+LIN-036,41163911918303,CDJ,11918303-CDJ Manutenção,411639_Treinamento / Cursos,Despesa com pessoal,Treinamento,CEPAC,PROGRAMA JOVEM APRENDIZ,2,DESPESA,True,Inclusão De Programa Jovem Aprendiz,True
+LIN-037,41163911918303,CDJ,11918303-CDJ Manutenção,411639_Treinamento / Cursos,Despesa com pessoal,Treinamento,-,SEMANA APRENDIZ,0,DESPESA,False,,True
+LIN-038,41164111918303,CDJ,11918303-CDJ Manutenção,411641_Viagens Nacionais / Internacionais,Viagens e locomoções,Viagens,-,-,0,DESPESA,False,Atendimento Para Equip De Manut Outros Cds,True
+LIN-039,41150111918303,CDJ,11918303-CDJ Manutenção,411501_Alugueis Eqptos/Outros,Infraestrutura,Aluguel de Equipamentos,ALUGAGERA,LOCAÇÃO DE GERADOR CQ,1,CONTRATO,False,,True
+LIN-040,41150111918303,CDJ,11918303-CDJ Manutenção,411501_Alugueis Eqptos/Outros,Infraestrutura,Aluguel de Equipamentos,UNIGERA,LOCAÇÃO DE GERADOR BELEZA,1,CONTRATO,False,Inclusão De Novo Gerador Para Automação Cdj,True
+LIN-041,41150111918303,CDJ,11918303-CDJ Manutenção,411501_Alugueis Eqptos/Outros,Infraestrutura,Aluguel de Equipamentos,BONATEC,CLIMATIZADORES - CDJ,8,DESPESA,False,Locação De Climatizadores Para Atendimento No Verão,True
+LIN-042,41150111918303,CDJ,11918303-CDJ Manutenção,411501_Alugueis Eqptos/Outros,Infraestrutura,Aluguel de Equipamentos,RENTALMASTER,LOCAÇÃO DE PLATAFORMA,1,CONTRATO,False,,True
+LIN-043,41160811918303,CDJ,11918303-CDJ Manutenção,411608_Confraternização,Despesa com pessoal,Confraternização,-,ANIVERSARIANTE DO MÊS - MANUTENÇÃO,20,DESPESA,False,Inclusão De Nova Linha,True
+LIN-044,41160811918303,CDJ,11918303-CDJ Manutenção,411608_Confraternização,Despesa com pessoal,Confraternização,-,REPASSE RH,0,DESPESA,True,,True
+LIN-045,41160211918303,CDJ,11918303-CDJ Manutenção,411602_Ambulatoriais,Despesa com pessoal,Custo com pessoal,-,REPASSE RH,0,DESPESA,False,,True
+LIN-046,41145311918313,CDA,11918313-CDA Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,RN LOGISTIK,MANUTENÇÃO SORTER OPTIMUS,0,CONTRATO,False,,True
+LIN-047,41145311918313,CDA,11918313-CDA Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,NOVA LOGIX,MANUTENÇÃO SORTER MOINSA,0,CONTRATO,False,,True
+LIN-048,41145311918313,CDA,11918313-CDA Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,RN NETWORK,HENRIQUE MOINSA,0,DESPESA,False,Novo Contrato De Suporte Remoto Moinsa (Projeto Expansão),True
+LIN-049,41145311918313,CDA,11918313-CDA Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,RN LOGISTIK,CONTRATO RN LOGISTIK,0,CONTRATO,False,Novo Contrato De Suporte Geral Rn (Projeto Expansão),True
+LIN-050,41145311918313,CDA,11918313-CDA Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,AGUIA,MANUTENÇÃO ESTEIRA SORTER,0,CONTRATO,False,,True
+LIN-051,41145311918313,CDA,11918313-CDA Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,AGUIA,MANUTENÇÃO ESTEIRA SORTER,0,CONTRATO,False,Novo Contrato De Reparo Roletes Motorizados Águia (Projeto Expansão),True
+LIN-052,41145311918313,CDA,11918313-CDA Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,MASTERTECH,MANUTENÇÃO COMPRESSORES,0,DESPESA,False,Reajuste De Contrato Cci,True
+LIN-053,41145311918313,CDA,11918313-CDA Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,CS INDUSTRIA/PORTAL,MANUTENÇÃO CORRETIVA NO BREAK,0,DESPESA,False,Unificado No Cdj,True
+LIN-054,41145411918313,CDA,11918313-CDA Manutenção,411454_Manutencao Ar Condicionado,Manutenção,Manut. Predial e instalações,-,MANUTENÇÃO CORRETIVA AR CONDICIONADO,0,DESPESA,False,,True
+LIN-055,41145611918313,CDA,11918313-CDA Manutenção,411456_Manutencao Escadas Rolantes E Elevadores,Manutenção,Manut. Predial e instalações,-,-,0,DESPESA,False,,True
+LIN-056,41145811918313,CDA,11918313-CDA Manutenção,411458_Mao De Obra Manutencao Por Terceiros,Manutenção,Serviço de Manutenção,-,-,0,DESPESA,False,,True
+LIN-057,41145911918313,CDA,11918313-CDA Manutenção,411459_Materiais De Manutencao,Manutenção,Mat. De Manutenção,DIVERSOS,"SPARE PARTS(RN,MOINSA E AGUIA)",0,DESPESA,False,,True
+LIN-058,41145911918313,CDA,11918313-CDA Manutenção,411459_Materiais De Manutencao,Manutenção,Mat. De Manutenção,VENTOTEC,COMPRA DE VENTILADORES,20,DESPESA,False,,True
+LIN-059,41146011918313,CDA,11918313-CDA Manutenção,411460_Manutencao Laudos Tecnicos,Manutenção,Serviço de Manutenção,-,-,0,DESPESA,False,,True
+LIN-060,41160811918313,CDA,11918313-CDA Manutenção,411608_Confraternização,Despesa com pessoal,Confraternização,-,REPASSE RH,0,DESPESA,True,,True
+LIN-061,41160211918313,CDA,11918313-CDA Manutenção,411602_Ambulatoriais,Despesa com pessoal,Custo com pessoal,-,REPASSE RH,0,DESPESA,False,,True
+LIN-062,41145280918603,CDW,80918603-CDW Manutenção,411452_Manut. Moveis E Utensilios,Manutenção,Manut. Móveis e Utensilios,LAURINGAR,AQUISIÇÃO DE CADEIRAS,21,DESPESA,False,Aquisição De 21 Cadeiras Devido Internalização,True
+LIN-063,41145380918603,CDW,80918603-CDW Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,COMPUDECK,MANUTENÇÃO SORTER COMPUDECK,0,CONTRATO,False,Reajuste De Contrato Cci,True
+LIN-064,41145380918603,CDW,80918603-CDW Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,TOLEDO,MANUTENÇÃO/CALIBRAÇÃO BALANÇA,0,DESPESA,False,Novo Contrato De Calibração De Balança,True
+LIN-065,41145380918603,CDW,80918603-CDW Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,DIVERSOS,"MANUTENÇÕES CIVIS, ELÉTRICAS E HIDRÁULICAS",0,DESPESA,False,Adequação De Painel Elétrico Para Ventiladores,True
+LIN-066,41145380918603,CDW,80918603-CDW Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,CS INDUSTIA,MANUTENÇÃO NO BREAK,0,DESPESA,False,Unificado No Cdj,True
+LIN-067,41145380918603,CDW,80918603-CDW Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,CS INDUSTIA,MANUTENÇÃO CORRETIVA NO BREAK,0,DESPESA,False,Unificado No Cdj,True
+LIN-068,41145380918603,CDW,80918603-CDW Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,MOTORES LIRA K/SEW/SERRAL/ABRATECH,MANUTENÇÃO MOTORES OSR,0,DESPESA,False,,True
+LIN-069,41145380918603,CDW,80918603-CDW Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,MOTORES LIRA K/SEW/SERRAL/ABRATECH,AQUISIÇÃO MOTORES OSR,0,DESPESA,False,"Compra De Motores Novos, Reposição Estoque",True
+LIN-070,41145480918603,CDW,80918603-CDW Manutenção,411454_Manutencao Ar Condicionado,Manutenção,Manut. Predial e instalações,BMAR,MANUTENÇÃO CORRETIVA AR CONDICIONADO,0,DESPESA,False,,True
+LIN-071,41145680918603,CDW,80918603-CDW Manutenção,411456_Manutencao Escadas Rolantes E Elevadores,Manutenção,Manut. Predial e instalações,-,-,0,DESPESA,False,,True
+LIN-072,41145880918603,CDW,80918603-CDW Manutenção,411458_Mao De Obra Manutencao Por Terceiros,Manutenção,Serviço de Manutenção,KNAPP,MANUTENÇÃO MENSAL MOTORES OSR,0,DESPESA,False,,True
+LIN-073,41145880918603,CDW,80918603-CDW Manutenção,411458_Mao De Obra Manutencao Por Terceiros,Manutenção,Serviço de Manutenção,KNAPP,-,0,DESPESA,False,,True
+LIN-074,41145880918603,CDW,80918603-CDW Manutenção,411458_Mao De Obra Manutencao Por Terceiros,Manutenção,Serviço de Manutenção,KNAPP,INVOICES,0,DESPESA,False,,True
+LIN-075,41145880918603,CDW,80918603-CDW Manutenção,411458_Mao De Obra Manutencao Por Terceiros,Manutenção,Serviço de Manutenção,KNAPP,HOT LINE,0,CONTRATO,False,,True
+LIN-076,41145880918603,CDW,80918603-CDW Manutenção,411458_Mao De Obra Manutencao Por Terceiros,Manutenção,Serviço de Manutenção,KNAPP,HOT LINE PERIODO FIM DE ANO / CHAMADA SPOTS,0,CONTRATO,False,,True
+LIN-077,41145980918603,CDW,80918603-CDW Manutenção,411459_Materiais De Manutencao,Manutenção,Mat. De Manutenção,DIVERSOS,MATERIAIS REPOSIÇÃO OSR (SPARE PARTS),0,DESPESA,False,Compra De Lonas Novas +Esteira Do Packing,True
+LIN-078,41145980918603,CDW,80918603-CDW Manutenção,411459_Materiais De Manutencao,Manutenção,Mat. De Manutenção,DIVERSOS,MATERIAL ELÉTRICO / CÍVIL,0,DESPESA,False,,True
+LIN-079,41145980918603,CDW,80918603-CDW Manutenção,411459_Materiais De Manutencao,Manutenção,Mat. De Manutenção,DALMAK,PEÇAS SELADORAS,0,DESPESA,False,,True
+LIN-080,41145980918603,CDW,80918603-CDW Manutenção,411459_Materiais De Manutencao,Manutenção,Mat. De Manutenção,FERRAMENTAL,COMPRA DE FERRAMENTAS,0,DESPESA,False,Compra De Ferramentas Para Novos Funcionários,True
+LIN-081,41146080918603,CDW,80918603-CDW Manutenção,411460_Manutencao Laudos Tecnicos,Manutenção,Serviço de Manutenção,-,-,0,DESPESA,False,,True
+LIN-082,41160880918603,CDW,80918603-CDW Manutenção,411608_Confraternização,Despesa com pessoal,Confraternização,-,REPASSE RH,0,DESPESA,True,,True
+LIN-083,41160280918603,CDW,80918603-CDW Manutenção,411602_Ambulatoriais,Despesa com pessoal,Custo com pessoal,-,REPASSE RH,0,DESPESA,False,,True
+LIN-084,41145311918503,CDR,11918503-CDR Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,PROSIL / FC ENGENHARIA / JE ELÉTRICA/ MEGACOM / TECHINICS,MUDANÇA DE SISTEMA ELÉTRICO / OBRAS CIVIS PREDIAL,0,DESPESA,False,,True
+LIN-085,41145311918503,CDR,11918503-CDR Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,-,ADEQUAÇÃO DO SISTEMA AVCB,0,DESPESA,False,,True
+LIN-086,41145311918503,CDR,11918503-CDR Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,IDEAL FIRE,PREVENTIVA SISTEMA DE INCÊNDIO,0,CONTRATO,False,,True
+LIN-087,41145311918503,CDR,11918503-CDR Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,RR SILVA,PREVENTIVA NOBREAKS,0,CONTRATO,False,Contrato De Preventiva Em Nobreaks,True
+LIN-088,41145311918503,CDR,11918503-CDR Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,RR SILVA,CORRETIVA NOBREAKS,0,DESPESA,False,Linha Adicional Para Corretiva Em Nobreaks,True
+LIN-089,41145311918503,CDR,11918503-CDR Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,JUNGHEINRICH /K2C,MANUTENÇÃO CORRETIVA EMPILHADEIRA/PALETEIRAS,0,DESPESA,False,,True
+LIN-090,41145311918503,CDR,11918503-CDR Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,VALE GERADORES,PREVENTIVA GRUPO GERADOR (QUADRIMESTRAL),2,CONTRATO,False,Contrato Novo De Preventiva Em Gerador,True
+LIN-091,41145311918503,CDR,11918503-CDR Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,VOLT MINAS,PREVENTIVA CABINE PRIMÁRIA (ANUAL),0,CONTRATO,False,,True
+LIN-092,41145311918503,CDR,11918503-CDR Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,K2C/ PROSIL/CARGOMAX,CORRETIVA DE RAMPAS / DOCA,14,DESPESA,False,,True
+LIN-093,41145311918503,CDR,11918503-CDR Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,VIGBAN/ ADT MONITORAMENTO,SISTEMA DE ACESSO / ALARME DAS DOCAS,14,DESPESA,False,,True
+LIN-094,41145311918503,CDR,11918503-CDR Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,VIGBAN / CHECKPOINT,MANUTENÇÃO PREVENTIVA EM EQUIPAMENTOS DE SISTEMA DE ACESSOS E CFTV,0,CONTRATO,False,,True
+LIN-095,41145311918503,CDR,11918503-CDR Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,PROSIL,ABASTECIMENTO DIESEL GERADOR,0,DESPESA,False,,True
+LIN-096,41145311918503,CDR,11918503-CDR Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,AEROTECK,CORRETIVA TUBO PNEUMÁTICO,2,DESPESA,False,,True
+LIN-097,41145411918503,CDR,11918503-CDR Manutenção,411454_Manutencao Ar Condicionado,Manutenção,Manut. Predial e instalações,MULTIARC REFRIGERAÇÃO,PREVENTIVA AR CONDICIONADO,0,CONTRATO,False,,True
+LIN-098,41145411918503,CDR,11918503-CDR Manutenção,411454_Manutencao Ar Condicionado,Manutenção,Manut. Predial e instalações,MULTIARC REFRIGERAÇÃO,CORRETIVA AR CONDICIONADO,0,DESPESA,False,,True
+LIN-099,41145611918503,CDR,11918503-CDR Manutenção,411456_Manutencao Escadas Rolantes E Elevadores,Manutenção,Manut. Predial e instalações,-,-,0,DESPESA,False,,True
+LIN-100,41145811918503,CDR,11918503-CDR Manutenção,411458_Mao De Obra Manutencao Por Terceiros,Manutenção,Serviço de Manutenção,PROSIL,APOIO TERCEIRIZADO DE TÉCNICO MANUTENÇÃO,0,DESPESA,False,Mão De Obra Adicional Para Cobrir Férias Final De Ano,True
+LIN-101,41145911918503,CDR,11918503-CDR Manutenção,411459_Materiais De Manutencao,Manutenção,Mat. De Manutenção,ELETROMAX / K2C / CAMPOS SERV. SOLUÇÕES / CHATUBA / AMOEDO,"COMPRA DE MATERIAIS DE CONSTRUÇÃO, ELÉTRICOS, HIDRÁULICOS, SISTEMA AÉREO",0,DESPESA,False,,True
+LIN-102,41145911918503,CDR,11918503-CDR Manutenção,411459_Materiais De Manutencao,Manutenção,Mat. De Manutenção,CIDADE DAS TINTAS / ECONOMIZE MAIS TINTAS / CASA DO MECÂNICO,FERRAMENTAS/TINTAS/PLACAS INFORMATIVAS/ADESIVOS,0,DESPESA,False,,True
+LIN-103,41146011918503,CDR,11918503-CDR Manutenção,411460_Manutencao Laudos Tecnicos,Manutenção,Serviço de Manutenção,VATTIMO TERMOGRAFIA,LAUDO DE TERMOGRAFIA,0,DESPESA,False,,True
+LIN-104,41150111918503,CDR,11918503-CDR Manutenção,411501_Alugueis Eqptos/Outros,Infraestrutura,Aluguel de Equipamentos,CLIMATIZADOR INDUSTRIAL,CLIMATIZADORES - CDR,10,DESPESA,True,,True
+LIN-105,41150111918503,CDR,11918503-CDR Manutenção,411501_Alugueis Eqptos/Outros,Infraestrutura,Aluguel de Equipamentos,MDM PROTEÇÃO SAUDE E SEGURANÇA CONTRA INCENDIO,LOCAÇÃO DE EXTINTORES - CDR ( EXTINTORES AP 75L),13,CONTRATO,False,Retirado do centro de Sesmet e transferido para Manutenção,True
+LIN-106,41163911918503,CDR,11918503-CDR Manutenção,411639_Treinamento / Cursos,Despesa com pessoal,Treinamento,MA CONSULTORIA,CAPACITAÇÃO TÉCNICOS MANUTENÇÃO - CDR,0,DESPESA,False,,True
+LIN-107,41145211918403,CDC,11918403-CDC Manutenção,411452_Manut. Moveis E Utensilios,Manutenção,Manut. Móveis e Utensilios,-,-,0,DESPESA,False,,True
+LIN-108,41145311918403,CDC,11918403-CDC Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,-,MANUTENÇÃO GERADOR,0,DESPESA,False,Contrato Novo Pois Equipamento É C&A,True
+LIN-109,41145311918403,CDC,11918403-CDC Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,-,ABASTECIMENTO GERADOR,0,DESPESA,False,Contrato Novo Pois Equipamento É C&A,True
+LIN-110,41145311918403,CDC,11918403-CDC Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,INVENT,CONTRATO DE MANUT INVENT,0,CONTRATO,False,Contrato Automação Optimus,True
+LIN-111,41145411918403,CDC,11918403-CDC Manutenção,411454_Manutencao Ar Condicionado,Manutenção,Manut. Predial e instalações,-,-,0,DESPESA,False,,True
+LIN-112,41145611918403,CDC,11918403-CDC Manutenção,411456_Manutencao Escadas Rolantes E Elevadores,Manutenção,Manut. Predial e instalações,-,-,0,DESPESA,False,,True
+LIN-113,41145811918403,CDC,11918403-CDC Manutenção,411458_Mao De Obra Manutencao Por Terceiros,Manutenção,Serviço de Manutenção,VIDEOJET,ETIQUETADORAS/AUTOMAÇÕES,2,DESPESA,False,Contrato De Manut De Etiquetadoras Videojet,True
+LIN-114,41145811918403,CDC,11918403-CDC Manutenção,411458_Mao De Obra Manutencao Por Terceiros,Manutenção,Serviço de Manutenção,AGENCIA,MO MANUTENÇÃO,0,DESPESA,False,Mão De Obra Para Pico De Operação,True
+LIN-115,41145911918403,CDC,11918403-CDC Manutenção,411459_Materiais De Manutencao,Manutenção,Mat. De Manutenção,INVENT,MATERIAIS PICK-TO-LIGHT  (SPARE PARTS),0,DESPESA,False,Peças De Reparo Na Automação Optimus,True
+LIN-116,41146011918403,CDC,11918403-CDC Manutenção,411460_Manutencao Laudos Tecnicos,Manutenção,Serviço de Manutenção,-,-,0,DESPESA,False,,True
+LIN-117,41146111918403,CDC,11918403-CDC Manutenção,411461_Contratos De  Manutenção,Manutenção,Serviço de Manutenção,-,-,0,DESPESA,False,,True
+LIN-118,41146111918403,CDC,11918403-CDC Manutenção,411461_Contratos De  Manutenção,Manutenção,Serviço de Manutenção,-,-,0,DESPESA,False,,True
+LIN-119,41145211918603,CDN,11918603-CDN Manutenção,411452_Manut. Moveis E Utensilios,Manutenção,Manut. Móveis e Utensilios,-,-,0,DESPESA,False,,True
+LIN-120,41145311918603,CDN,11918603-CDN Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,-,"MANUTENÇÃO PREVENTIVA CIVIL, HIDRÁULICA E ELÉTRICA",0,CONTRATO,False,,True
+LIN-121,41145311918603,CDN,11918603-CDN Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,-,-,0,DESPESA,False,,True
+LIN-122,41145311918603,CDN,11918603-CDN Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,-,-,0,DESPESA,False,,True
+LIN-123,41145311918603,CDN,11918603-CDN Manutenção,411453_Manut. Predios E Instalacoes,Manutenção,Manut. Predial e instalações,-,-,0,DESPESA,False,,True
+LIN-124,41145411918603,CDN,11918603-CDN Manutenção,411454_Manutencao Ar Condicionado,Manutenção,Manut. Predial e instalações,-,-,0,DESPESA,False,,True
+LIN-125,41145611918603,CDN,11918603-CDN Manutenção,411456_Manutencao Escadas Rolantes E Elevadores,Manutenção,Manut. Predial e instalações,-,-,0,DESPESA,False,,True
+LIN-126,41145811918603,CDN,11918603-CDN Manutenção,411458_Mao De Obra Manutencao Por Terceiros,Manutenção,Serviço de Manutenção,-,-,2,DESPESA,False,,True
+LIN-127,41145811918603,CDN,11918603-CDN Manutenção,411458_Mao De Obra Manutencao Por Terceiros,Manutenção,Serviço de Manutenção,-,MO MANUTENÇÃO,0,DESPESA,False,,True
+LIN-128,41145911918603,CDN,11918603-CDN Manutenção,411459_Materiais De Manutencao,Manutenção,Mat. De Manutenção,-,MATERIAL ELÉTRICO / CÍVIL,0,DESPESA,False,,True
+LIN-129,41146011918603,CDN,11918603-CDN Manutenção,411460_Manutencao Laudos Tecnicos,Manutenção,Serviço de Manutenção,-,-,0,DESPESA,False,,True
+LIN-130,41146111918603,CDN,11918603-CDN Manutenção,411461_Contratos De  Manutenção,Manutenção,Serviço de Manutenção,-,-,0,DESPESA,False,,True
+LIN-131,41146111918603,CDN,11918603-CDN Manutenção,411461_Contratos De  Manutenção,Manutenção,Serviço de Manutenção,-,-,0,DESPESA,False,,True
+LIN-132,41150111918603,CDN,11918603-CDN Manutenção,411501_Alugueis Eqptos/Outros,Manutenção,Aluguel de Equipamentos,-,LOCAÇÃO DE PLATAFORMA,1,CONTRATO,True,,True
